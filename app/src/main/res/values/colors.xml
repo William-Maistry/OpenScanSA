@@ -1,0 +1,6 @@
+<resources>
+    <color name="open_scan_primary">#FF0000</color>
+    <color name="open_scan_secondary">#D32F2F</color>
+    <color name="scrim">#99000000</color>
+    <color name="splash_background">#F7FBF7</color>
+</resources>

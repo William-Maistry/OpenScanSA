@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a",
+  "command": "\"C:\\Users\\William Maistry\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe\" --target=armv7-none-linux-androideabi26 --sysroot=\"C:/Users/William Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dnativepdf417_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\nativepdf417.dir\\NativePdf417.cpp.o -c C:\\Scanner\\app\\src\\main\\cpp\\NativePdf417.cpp",
+  "file": "C:\\Scanner\\app\\src\\main\\cpp\\NativePdf417.cpp"
+}
+]

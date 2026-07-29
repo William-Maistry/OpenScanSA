@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.OpenScanSA" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/open_scan_primary</item>
+        <item name="colorSecondary">@color/open_scan_secondary</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+    </style>
+    <style name="Theme.OpenScanSA.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_scan</item>
+        <item name="postSplashScreenTheme">@style/Theme.OpenScanSA</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.openscansa.app-mergeDebugResources-3:/layout/fragment_scanner.xml",
+        "source": "com.openscansa.app-main-6:/layout/fragment_scanner.xml"
+    },
+    {
+        "merged": "com.openscansa.app-mergeDebugResources-3:/layout/fragment_settings.xml",
+        "source": "com.openscansa.app-main-6:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.openscansa.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.openscansa.app-main-6:/layout/activity_main.xml"
+    }
+]

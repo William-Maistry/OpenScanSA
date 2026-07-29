@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.openscansa.app-debug-4:/menu_bottom_navigation.xml.flat",
+        "source": "com.openscansa.app-main-6:/menu/bottom_navigation.xml"
+    },
+    {
+        "merged": "com.openscansa.app-debug-4:/layout_fragment_settings.xml.flat",
+        "source": "com.openscansa.app-main-6:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.openscansa.app-debug-4:/layout_fragment_scanner.xml.flat",
+        "source": "com.openscansa.app-main-6:/layout/fragment_scanner.xml"
+    },
+    {
+        "merged": "com.openscansa.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.openscansa.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.openscansa.app-debug-4:/drawable_ic_scan.xml.flat",
+        "source": "com.openscansa.app-main-6:/drawable/ic_scan.xml"
+    },
+    {
+        "merged": "com.openscansa.app-debug-4:/drawable_ic_settings.xml.flat",
+        "source": "com.openscansa.app-main-6:/drawable/ic_settings.xml"
+    }
+]

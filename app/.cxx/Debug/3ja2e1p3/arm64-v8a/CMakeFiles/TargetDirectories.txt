@@ -1,0 +1,3 @@
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/arm64-v8a/CMakeFiles/nativepdf417.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/arm64-v8a/CMakeFiles/rebuild_cache.dir
