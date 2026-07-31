@@ -1,9 +1,2 @@
 ninja: Entering directory `C:\Scanner\app\.cxx\Debug\3ja2e1p3\armeabi-v7a'
-[1/2] Building CXX object CMakeFiles/native-scanner.dir/scanner.cpp.o
-FAILED: CMakeFiles/native-scanner.dir/scanner.cpp.o 
-"C:\Users\William Maistry\AppData\Local\Android\Sdk\ndk\29.0.13846066\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe" --target=armv7-none-linux-androideabi26 --sysroot="C:/Users/William Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot" -Dnative_scanner_EXPORTS -IC:/Scanner/app/src/main/cpp -IC:/Scanner/app/src/main/cpp/core/core/src -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -MD -MT CMakeFiles/native-scanner.dir/scanner.cpp.o -MF CMakeFiles\native-scanner.dir\scanner.cpp.o.d -o CMakeFiles/native-scanner.dir/scanner.cpp.o -c C:/Scanner/app/src/main/cpp/scanner.cpp
-C:/Scanner/app/src/main/cpp/scanner.cpp:6:10: fatal error: 'ReadBarcodes.h' file not found
-    6 | #include "ReadBarcodes.h"
-      |          ^~~~~~~~~~~~~~~~
-1 error generated.
-ninja: build stopped: subcommand failed.
+ninja: no work to do.

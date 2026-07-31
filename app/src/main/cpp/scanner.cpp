@@ -36,5 +36,16 @@ std::string DecodePDF417(
     if (!result.isValid())
         return "";
 
-    return result.text();
+    const auto& bytes = result.bytes();
+
+    std::string dump;
+
+    for (uint8_t b : bytes)
+    {
+        char tmp[4];
+        sprintf(tmp, "%02X ", b);
+        dump += tmp;
+    }
+
+    return dump;
 }
