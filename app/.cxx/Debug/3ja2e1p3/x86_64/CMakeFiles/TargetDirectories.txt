@@ -1,3 +1,14 @@
-C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/nativepdf417.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/native-scanner.dir
 C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/edit_cache.dir
 C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/rebuild_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/list_install_components.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/install.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/install/local.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/CMakeFiles/install/strip.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/edit_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/rebuild_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/list_install_components.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/install.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/install/local.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/install/strip.dir

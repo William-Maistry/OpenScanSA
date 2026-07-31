@@ -1,8 +1,13 @@
 [
 {
   "directory": "C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86",
-  "command": "\"C:\\Users\\William Maistry\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe\" --target=i686-none-linux-android26 --sysroot=\"C:/Users/William Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dnative_scanner_EXPORTS -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\native-scanner.dir\\NativeScanner.cpp.o -c C:\\Scanner\\app\\src\\main\\cpp\\NativeScanner.cpp",
+  "command": "\"C:\\Users\\William Maistry\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe\" --target=i686-none-linux-android26 --sysroot=\"C:/Users/William Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dnative_scanner_EXPORTS -IC:/Scanner/app/src/main/cpp -IC:/Scanner/app/src/main/cpp/core/core/src -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\native-scanner.dir\\NativeScanner.cpp.o -c C:\\Scanner\\app\\src\\main\\cpp\\NativeScanner.cpp",
   "file": "C:\\Scanner\\app\\src\\main\\cpp\\NativeScanner.cpp"
+},
+{
+  "directory": "C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86",
+  "command": "\"C:\\Users\\William Maistry\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe\" --target=i686-none-linux-android26 --sysroot=\"C:/Users/William Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot\" -Dnative_scanner_EXPORTS -IC:/Scanner/app/src/main/cpp -IC:/Scanner/app/src/main/cpp/core/core/src -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86/core -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\native-scanner.dir\\scanner.cpp.o -c C:\\Scanner\\app\\src\\main\\cpp\\scanner.cpp",
+  "file": "C:\\Scanner\\app\\src\\main\\cpp\\scanner.cpp"
 },
 {
   "directory": "C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86",

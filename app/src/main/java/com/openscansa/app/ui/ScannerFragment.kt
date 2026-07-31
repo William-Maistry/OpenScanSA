@@ -73,9 +73,13 @@ class ScannerFragment : Fragment() {
         cameraScanner?.start(
             viewLifecycleOwner,
             binding.previewView,
+
             onBarcode = { value, format, _ ->
-                requireActivity().runOnUiThread { scannerViewModel.onBarcodeDetected(value, format) }
+                requireActivity().runOnUiThread {
+                    scannerViewModel.onBarcodeDetected(value, format)
+                }
             },
+
             onFrameDetection = { detections ->
                 val now = System.currentTimeMillis()
                 // FPS calculation
@@ -107,6 +111,12 @@ class ScannerFragment : Fragment() {
                 }
 
                 binding.debugOverlay.text = debugText
+            },
+
+            onNativeDebug = { text ->
+                requireActivity().runOnUiThread {
+                    binding.debugOverlay.text = text
+                }
             }
         )
         cameraScanner?.setTorch(torchEnabled)

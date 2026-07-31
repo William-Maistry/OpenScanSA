@@ -71,7 +71,8 @@ class CameraScanner(private val context: Context) {
         owner: LifecycleOwner,
         previewView: PreviewView,
         onBarcode: (String, String, RectF?) -> Unit,
-        onFrameDetection: (List<BarcodeDebugDetection>) -> Unit
+        onFrameDetection: (List<BarcodeDebugDetection>) -> Unit,
+        onNativeDebug: (String) -> Unit
     ) {
         val providerFuture = ProcessCameraProvider.getInstance(context)
         providerFuture.addListener({
@@ -132,13 +133,46 @@ class CameraScanner(private val context: Context) {
                 try {
                     val startZ = System.currentTimeMillis()
 
-                    zxingResult = tryDecodeEntireFrame(
-                        reader = zxingReader,
-                        yData = zxingData,
-                        width = zxingWidth,
-                        height = zxingHeight
-                    )
+                    val nativeText =
+                        tryDecodeWithCrops(
+                            zxingData,
+                            zxingWidth,
+                            zxingHeight
+                        )
 
+                    mainHandler.post {
+                        onNativeDebug(
+                            """
+                    Native Decoder
+                    --------------
+                    Resolution : ${zxingWidth} x ${zxingHeight}
+                    Rotation   : $rotation
+                    Result     : ${
+                        if (nativeText.isNullOrBlank())
+                            "NO PDF417 FOUND"
+                        else
+                            "SUCCESS"
+                    }
+                    Length     : ${nativeText?.length ?: 0}
+                            """.trimIndent()
+                        )
+                    }
+
+                    if (!nativeText.isNullOrBlank()) {
+                        Log.d(TAG, "Native PDF417 decoder succeeded")
+
+                        mainHandler.post {
+                            onBarcode(
+                                nativeText,
+                                "PDF417",
+                                null
+                            )
+                        }
+
+                        processingFrame = false
+                        imageProxy.close()
+                        return@setAnalyzer
+                    }
                     
 
                     zxingTime = System.currentTimeMillis() - startZ
@@ -321,21 +355,62 @@ class CameraScanner(private val context: Context) {
     }
 
     private fun tryDecodeEntireFrame(
-        reader: MultiFormatReader,
         yData: ByteArray,
         width: Int,
         height: Int
-    ): Result? {
-        val originalResult = tryDecodeWithHints(reader, yData, width, height, pdf417Hints)
-        if (originalResult != null) return originalResult
+    ): String? {
 
-        val contrastedResult = tryDecodeWithHints(reader, enhanceContrast(yData), width, height, pdf417Hints)
-        if (contrastedResult != null) return contrastedResult
+        return NativeScanner.decodePDF417(
+            yData,
+            width,
+            height
+        )
 
-        val scaled2xResult = tryDecodeWithHints(reader, upscaleYPlane(yData, width, height, 2), width * 2, height * 2, pdf417Hints)
-        if (scaled2xResult != null) return scaled2xResult
+    }
 
-        return tryDecodeWithHints(reader, upscaleYPlane(yData, width, height, 3), width * 3, height * 3, pdf417Hints)
+    private fun tryDecodeWithCrops(
+        yData: ByteArray,
+        width: Int,
+        height: Int
+    ): String? {
+
+        val crops = listOf(
+            Pair(0.00f, 0.55f),
+            Pair(0.10f, 0.60f),
+            Pair(0.20f, 0.70f)
+        )
+
+        for ((start, portion) in crops) {
+
+            val top = (height * start).toInt()
+
+            val cropHeight = (height * portion).toInt()
+
+            val rect = Rect(
+                0,
+                top,
+                width,
+                minOf(height, top + cropHeight)
+            )
+
+            val cropped = cropYRegion(
+                yData,
+                width,
+                height,
+                rect
+            )
+
+            val result = NativeScanner.decodePDF417(
+                cropped,
+                rect.width(),
+                rect.height()
+            )
+
+            if (!result.isNullOrBlank())
+                return result
+        }
+
+        return null
     }
 
     private fun tryDecodeWithHints(

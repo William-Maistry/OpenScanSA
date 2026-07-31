@@ -268,3 +268,20 @@ Parsed CXX implicit link information from above output:
   implicit fwks: []
 
 
+Performing C++ SOURCE FILE Test HAS_FILE_PREFIX_ARG succeeded with the following output:
+Change Dir: C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Users/William Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/bin/ninja.exe cmTC_17406 && [1/2] Building CXX object CMakeFiles/cmTC_17406.dir/src.cxx.o
+[2/2] Linking CXX executable cmTC_17406
+
+
+Source file was:
+int main() { return 0; }
+Determining if the include file pthread.h exists passed with the following output:
+Change Dir: C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Users/William Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/bin/ninja.exe cmTC_b81f0 && [1/2] Building C object CMakeFiles/cmTC_b81f0.dir/CheckIncludeFile.c.o
+[2/2] Linking C executable cmTC_b81f0
+
+
+

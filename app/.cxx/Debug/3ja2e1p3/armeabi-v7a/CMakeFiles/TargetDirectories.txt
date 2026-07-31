@@ -1,3 +1,14 @@
-C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/nativepdf417.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/native-scanner.dir
 C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/edit_cache.dir
 C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/list_install_components.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/install.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/install/local.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/CMakeFiles/install/strip.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/ZXing.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/edit_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/rebuild_cache.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/list_install_components.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/install.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/install/local.dir
+C:/Scanner/app/.cxx/Debug/3ja2e1p3/armeabi-v7a/core/CMakeFiles/install/strip.dir

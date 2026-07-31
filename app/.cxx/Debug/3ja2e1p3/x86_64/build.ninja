@@ -11,7 +11,7 @@
 # =============================================================================
 
 # =============================================================================
-# Project: openscansa
+# Project: OpenScanSA
 # Configurations: Debug
 # =============================================================================
 
@@ -41,43 +41,49 @@ include CMakeFiles/rules.ninja
 
 cmake_ninja_workdir = C$:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/
 # =============================================================================
-# Object build statements for SHARED_LIBRARY target nativepdf417
+# Object build statements for SHARED_LIBRARY target native-scanner
 
 
 #############################################
-# Order-only phony target for nativepdf417
+# Order-only phony target for native-scanner
 
-build cmake_object_order_depends_target_nativepdf417: phony || CMakeFiles/nativepdf417.dir
+build cmake_object_order_depends_target_native-scanner: phony || cmake_object_order_depends_target_ZXing
 
-build CMakeFiles/nativepdf417.dir/NativePdf417.cpp.o: CXX_COMPILER__nativepdf417_Debug C$:/Scanner/app/src/main/cpp/NativePdf417.cpp || cmake_object_order_depends_target_nativepdf417
-  DEFINES = -Dnativepdf417_EXPORTS
-  DEP_FILE = CMakeFiles\nativepdf417.dir\NativePdf417.cpp.o.d
+build CMakeFiles/native-scanner.dir/NativeScanner.cpp.o: CXX_COMPILER__native-scanner_Debug C$:/Scanner/app/src/main/cpp/NativeScanner.cpp || cmake_object_order_depends_target_native-scanner
+  DEFINES = -Dnative_scanner_EXPORTS
+  DEP_FILE = CMakeFiles\native-scanner.dir\NativeScanner.cpp.o.d
   FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC
-  OBJECT_DIR = CMakeFiles\nativepdf417.dir
-  OBJECT_FILE_DIR = CMakeFiles\nativepdf417.dir
-  TARGET_COMPILE_PDB = CMakeFiles\nativepdf417.dir\
-  TARGET_PDB = C:\Scanner\app\build\intermediates\cxx\Debug\3ja2e1p3\obj\x86_64\libnativepdf417.pdb
+  INCLUDES = -IC:/Scanner/app/src/main/cpp -IC:/Scanner/app/src/main/cpp/core/core/src -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = CMakeFiles\native-scanner.dir
+  OBJECT_FILE_DIR = CMakeFiles\native-scanner.dir
+
+build CMakeFiles/native-scanner.dir/scanner.cpp.o: CXX_COMPILER__native-scanner_Debug C$:/Scanner/app/src/main/cpp/scanner.cpp || cmake_object_order_depends_target_native-scanner
+  DEFINES = -Dnative_scanner_EXPORTS
+  DEP_FILE = CMakeFiles\native-scanner.dir\scanner.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC
+  INCLUDES = -IC:/Scanner/app/src/main/cpp -IC:/Scanner/app/src/main/cpp/core/core/src -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = CMakeFiles\native-scanner.dir
+  OBJECT_FILE_DIR = CMakeFiles\native-scanner.dir
 
 
 # =============================================================================
-# Link build statements for SHARED_LIBRARY target nativepdf417
+# Link build statements for SHARED_LIBRARY target native-scanner
 
 
 #############################################
-# Link the shared library C:\Scanner\app\build\intermediates\cxx\Debug\3ja2e1p3\obj\x86_64\libnativepdf417.so
+# Link the shared library C:\Scanner\app\build\intermediates\cxx\Debug\3ja2e1p3\obj\x86_64\libnative-scanner.so
 
-build C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnativepdf417.so: CXX_SHARED_LIBRARY_LINKER__nativepdf417_Debug CMakeFiles/nativepdf417.dir/NativePdf417.cpp.o | C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/26/liblog.so
+build C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnative-scanner.so: CXX_SHARED_LIBRARY_LINKER__native-scanner_Debug CMakeFiles/native-scanner.dir/NativeScanner.cpp.o CMakeFiles/native-scanner.dir/scanner.cpp.o | core/libZXing.a || core/libZXing.a
   LANGUAGE_COMPILE_FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info
   LINK_FLAGS = -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments
-  LINK_LIBRARIES = "C:/Users/William Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/26/liblog.so"  -latomic -lm
-  OBJECT_DIR = CMakeFiles\nativepdf417.dir
+  LINK_LIBRARIES = core/libZXing.a  -llog  -pthread  -latomic -lm
+  OBJECT_DIR = CMakeFiles\native-scanner.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  SONAME = libnativepdf417.so
+  SONAME = libnative-scanner.so
   SONAME_FLAG = -Wl,-soname,
-  TARGET_COMPILE_PDB = CMakeFiles\nativepdf417.dir\
-  TARGET_FILE = C:\Scanner\app\build\intermediates\cxx\Debug\3ja2e1p3\obj\x86_64\libnativepdf417.so
-  TARGET_PDB = C:\Scanner\app\build\intermediates\cxx\Debug\3ja2e1p3\obj\x86_64\libnativepdf417.pdb
+  TARGET_FILE = C:\Scanner\app\build\intermediates\cxx\Debug\3ja2e1p3\obj\x86_64\libnative-scanner.so
+  TARGET_PDB = native-scanner.so.dbg
 
 
 #############################################
@@ -102,12 +108,713 @@ build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
 
 build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
+
+#############################################
+# Utility command for list_install_components
+
+build list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build CMakeFiles/install.util: CUSTOM_COMMAND all
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64 && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build install: phony CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build CMakeFiles/install/local.util: CUSTOM_COMMAND all
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64 && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build install/local: phony CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build CMakeFiles/install/strip.util: CUSTOM_COMMAND all
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64 && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build install/strip: phony CMakeFiles/install/strip.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# C:/Scanner/app/src/main/cpp/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for STATIC_LIBRARY target ZXing
+
+
+#############################################
+# Order-only phony target for ZXing
+
+build cmake_object_order_depends_target_ZXing: phony || core/CMakeFiles/ZXing.dir
+
+build core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.cxx | core/CMakeFiles/ZXing.dir/cmake_pch.hxx || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\cmake_pch.hxx.pch.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -fpch-instantiate-templates -Xclang -emit-pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx -x c++-header
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir
+
+build core/CMakeFiles/ZXing.dir/src/Barcode.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/Barcode.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\Barcode.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/BarcodeFormat.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/BarcodeFormat.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\BarcodeFormat.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/BitMatrix.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/BitMatrix.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\BitMatrix.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/BitMatrixIO.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/BitMatrixIO.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\BitMatrixIO.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/CharacterSet.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/CharacterSet.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\CharacterSet.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/CreateBarcode.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/CreateBarcode.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\CreateBarcode.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/Content.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/Content.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\Content.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/ECI.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/ECI.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\ECI.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/Error.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/Error.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\Error.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/GTIN.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/GTIN.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\GTIN.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/JSON.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/JSON.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\JSON.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/ReadBarcode.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/ReadBarcode.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\ReadBarcode.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/ReedSolomon.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/ReedSolomon.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\ReedSolomon.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/Utf.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/Utf.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\Utf.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/WriteBarcode.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/WriteBarcode.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\WriteBarcode.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/ZXingCpp.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/ZXingCpp.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\ZXingCpp.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/BitArray.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/BitArray.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\BitArray.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/HRI.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/HRI.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\HRI.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/BinaryBitmap.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/BinaryBitmap.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\BinaryBitmap.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/BitSource.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/BitSource.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\BitSource.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/ConcentricFinder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/ConcentricFinder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\ConcentricFinder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/GlobalHistogramBinarizer.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/GlobalHistogramBinarizer.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\GlobalHistogramBinarizer.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/GridSampler.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/GridSampler.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\GridSampler.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/LocalGrid.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/LocalGrid.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\LocalGrid.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/HybridBinarizer.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/HybridBinarizer.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\HybridBinarizer.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/MultiFormatReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/MultiFormatReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\MultiFormatReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/PerspectiveTransform.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/PerspectiveTransform.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\PerspectiveTransform.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/ResultPoint.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/ResultPoint.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\ResultPoint.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/TextDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/TextDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\TextDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/WhiteRectDetector.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/WhiteRectDetector.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\WhiteRectDetector.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src
+
+build core/CMakeFiles/ZXing.dir/src/aztec/AZDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/aztec/AZDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\aztec\AZDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\aztec
+
+build core/CMakeFiles/ZXing.dir/src/aztec/AZDetector.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/aztec/AZDetector.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\aztec\AZDetector.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\aztec
+
+build core/CMakeFiles/ZXing.dir/src/aztec/AZReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/aztec/AZReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\aztec\AZReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\aztec
+
+build core/CMakeFiles/ZXing.dir/src/datamatrix/DMBitLayout.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/datamatrix/DMBitLayout.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\datamatrix\DMBitLayout.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\datamatrix
+
+build core/CMakeFiles/ZXing.dir/src/datamatrix/DMVersion.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/datamatrix/DMVersion.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\datamatrix\DMVersion.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\datamatrix
+
+build core/CMakeFiles/ZXing.dir/src/datamatrix/DMDataBlock.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/datamatrix/DMDataBlock.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\datamatrix\DMDataBlock.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\datamatrix
+
+build core/CMakeFiles/ZXing.dir/src/datamatrix/DMDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/datamatrix/DMDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\datamatrix\DMDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\datamatrix
+
+build core/CMakeFiles/ZXing.dir/src/datamatrix/DMDetector.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/datamatrix/DMDetector.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\datamatrix\DMDetector.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\datamatrix
+
+build core/CMakeFiles/ZXing.dir/src/datamatrix/DMReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/datamatrix/DMReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\datamatrix\DMReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\datamatrix
+
+build core/CMakeFiles/ZXing.dir/src/maxicode/MCBitMatrixParser.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/maxicode/MCBitMatrixParser.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\maxicode\MCBitMatrixParser.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\maxicode
+
+build core/CMakeFiles/ZXing.dir/src/maxicode/MCDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/maxicode/MCDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\maxicode\MCDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\maxicode
+
+build core/CMakeFiles/ZXing.dir/src/maxicode/MCReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/maxicode/MCReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\maxicode\MCReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\maxicode
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODUPCEANCommon.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODUPCEANCommon.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODUPCEANCommon.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODCodabarReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODCodabarReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODCodabarReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODCode39Reader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODCode39Reader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODCode39Reader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODCode93Reader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODCode93Reader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODCode93Reader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODCode128Reader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODCode128Reader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODCode128Reader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODDataBarCommon.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODDataBarCommon.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODDataBarCommon.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODDataBarReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODDataBarReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODDataBarReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODDataBarExpandedBitDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODDataBarExpandedBitDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODDataBarExpandedBitDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODDataBarExpandedReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODDataBarExpandedReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODDataBarExpandedReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODDataBarLimitedReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODDataBarLimitedReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODDataBarLimitedReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODDXFilmEdgeReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODDXFilmEdgeReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODDXFilmEdgeReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODITFReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODITFReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODITFReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODTelepenReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODTelepenReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODTelepenReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODMultiUPCEANReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODMultiUPCEANReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODMultiUPCEANReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/oned/ODReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/oned/ODReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\oned\ODReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\oned
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/ZXBigInteger.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/ZXBigInteger.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\ZXBigInteger.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDF417.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDF417.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDF417.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFBarcodeValue.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFBarcodeValue.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFBarcodeValue.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFBoundingBox.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFBoundingBox.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFBoundingBox.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFCodewordDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFCodewordDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFCodewordDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFDetectionResult.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFDetectionResult.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFDetectionResult.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFDetectionResultColumn.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFDetectionResultColumn.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFDetectionResultColumn.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFDetector.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFDetector.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFDetector.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/PDFScanningDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/PDFScanningDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\PDFScanningDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/pdf417/MicroPDFReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/pdf417/MicroPDFReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\pdf417\MicroPDFReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\pdf417
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRCodecMode.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRCodecMode.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRCodecMode.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRErrorCorrectionLevel.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRErrorCorrectionLevel.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRErrorCorrectionLevel.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRVersion.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRVersion.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRVersion.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRBitMatrixParser.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRBitMatrixParser.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRBitMatrixParser.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRDataBlock.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRDataBlock.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRDataBlock.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRDecoder.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRDecoder.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRDecoder.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRDetector.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRDetector.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRDetector.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRFormatInformation.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRFormatInformation.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRFormatInformation.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/qrcode/QRReader.cpp.o: CXX_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/qrcode/QRReader.cpp | core/CMakeFiles/ZXing.dir/cmake_pch.hxx core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\qrcode\QRReader.cpp.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread -std=c++20 -Winvalid-pch -Xclang -include-pch -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx.pch -Xclang -include -Xclang C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core/CMakeFiles/ZXing.dir/cmake_pch.hxx
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\qrcode
+
+build core/CMakeFiles/ZXing.dir/src/libzueci/zueci.c.o: C_COMPILER__ZXing_Debug C$:/Scanner/app/src/main/cpp/core/src/libzueci/zueci.c || cmake_object_order_depends_target_ZXing
+  DEP_FILE = core\CMakeFiles\ZXing.dir\src\libzueci\zueci.c.o.d
+  FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -DZXING_INTERNAL -Wall -Wextra -Wno-missing-braces -Werror=undef -Werror=return-type -fmacro-prefix-map=C:/Scanner/app/src/main/cpp/core/= -pthread  -DZUECI_EMBED_NO_TO_ECI
+  INCLUDES = -IC:/Scanner/app/src/main/cpp/core/src -IC:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  OBJECT_FILE_DIR = core\CMakeFiles\ZXing.dir\src\libzueci
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target ZXing
+
+
+#############################################
+# Link the static library core\libZXing.a
+
+build core/libZXing.a: CXX_STATIC_LIBRARY_LINKER__ZXing_Debug core/CMakeFiles/ZXing.dir/src/Barcode.cpp.o core/CMakeFiles/ZXing.dir/src/BarcodeFormat.cpp.o core/CMakeFiles/ZXing.dir/src/BitMatrix.cpp.o core/CMakeFiles/ZXing.dir/src/BitMatrixIO.cpp.o core/CMakeFiles/ZXing.dir/src/CharacterSet.cpp.o core/CMakeFiles/ZXing.dir/src/CreateBarcode.cpp.o core/CMakeFiles/ZXing.dir/src/Content.cpp.o core/CMakeFiles/ZXing.dir/src/ECI.cpp.o core/CMakeFiles/ZXing.dir/src/Error.cpp.o core/CMakeFiles/ZXing.dir/src/GTIN.cpp.o core/CMakeFiles/ZXing.dir/src/JSON.cpp.o core/CMakeFiles/ZXing.dir/src/ReadBarcode.cpp.o core/CMakeFiles/ZXing.dir/src/ReedSolomon.cpp.o core/CMakeFiles/ZXing.dir/src/Utf.cpp.o core/CMakeFiles/ZXing.dir/src/WriteBarcode.cpp.o core/CMakeFiles/ZXing.dir/src/ZXingCpp.cpp.o core/CMakeFiles/ZXing.dir/src/BitArray.cpp.o core/CMakeFiles/ZXing.dir/src/HRI.cpp.o core/CMakeFiles/ZXing.dir/src/BinaryBitmap.cpp.o core/CMakeFiles/ZXing.dir/src/BitSource.cpp.o core/CMakeFiles/ZXing.dir/src/ConcentricFinder.cpp.o core/CMakeFiles/ZXing.dir/src/GlobalHistogramBinarizer.cpp.o core/CMakeFiles/ZXing.dir/src/GridSampler.cpp.o core/CMakeFiles/ZXing.dir/src/LocalGrid.cpp.o core/CMakeFiles/ZXing.dir/src/HybridBinarizer.cpp.o core/CMakeFiles/ZXing.dir/src/MultiFormatReader.cpp.o core/CMakeFiles/ZXing.dir/src/PerspectiveTransform.cpp.o core/CMakeFiles/ZXing.dir/src/ResultPoint.cpp.o core/CMakeFiles/ZXing.dir/src/TextDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/WhiteRectDetector.cpp.o core/CMakeFiles/ZXing.dir/src/aztec/AZDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/aztec/AZDetector.cpp.o core/CMakeFiles/ZXing.dir/src/aztec/AZReader.cpp.o core/CMakeFiles/ZXing.dir/src/datamatrix/DMBitLayout.cpp.o core/CMakeFiles/ZXing.dir/src/datamatrix/DMVersion.cpp.o core/CMakeFiles/ZXing.dir/src/datamatrix/DMDataBlock.cpp.o core/CMakeFiles/ZXing.dir/src/datamatrix/DMDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/datamatrix/DMDetector.cpp.o core/CMakeFiles/ZXing.dir/src/datamatrix/DMReader.cpp.o core/CMakeFiles/ZXing.dir/src/maxicode/MCBitMatrixParser.cpp.o core/CMakeFiles/ZXing.dir/src/maxicode/MCDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/maxicode/MCReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODUPCEANCommon.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODCodabarReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODCode39Reader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODCode93Reader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODCode128Reader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODDataBarCommon.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODDataBarReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODDataBarExpandedBitDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODDataBarExpandedReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODDataBarLimitedReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODDXFilmEdgeReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODITFReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODTelepenReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODMultiUPCEANReader.cpp.o core/CMakeFiles/ZXing.dir/src/oned/ODReader.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/ZXBigInteger.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDF417.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFBarcodeValue.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFBoundingBox.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFCodewordDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFDetectionResult.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFDetectionResultColumn.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFDetector.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFReader.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/PDFScanningDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/pdf417/MicroPDFReader.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRCodecMode.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRErrorCorrectionLevel.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRVersion.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRBitMatrixParser.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRDataBlock.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRDecoder.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRDetector.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRFormatInformation.cpp.o core/CMakeFiles/ZXing.dir/src/qrcode/QRReader.cpp.o core/CMakeFiles/ZXing.dir/src/libzueci/zueci.c.o
+  LANGUAGE_COMPILE_FLAGS = -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info
+  OBJECT_DIR = core\CMakeFiles\ZXing.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = core\libZXing.a
+  TARGET_PDB = ZXing.a.dbg
+
+
+#############################################
+# Utility command for edit_cache
+
+build core/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64\core && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build core/edit_cache: phony core/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build core/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64\core && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" --regenerate-during-build -SC:\Scanner\app\src\main\cpp -BC:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build core/rebuild_cache: phony core/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build core/list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build core/CMakeFiles/install.util: CUSTOM_COMMAND core/all
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64\core && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build core/install: phony core/CMakeFiles/install.util
+
+
+#############################################
+# Utility command for install/local
+
+build core/CMakeFiles/install/local.util: CUSTOM_COMMAND core/all
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64\core && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build core/install/local: phony core/CMakeFiles/install/local.util
+
+
+#############################################
+# Utility command for install/strip
+
+build core/CMakeFiles/install/strip.util: CUSTOM_COMMAND core/all
+  COMMAND = cmd.exe /C "cd /D C:\Scanner\app\.cxx\Debug\3ja2e1p3\x86_64\core && "C:\Users\William Maistry\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe" -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake"
+  DESC = Installing the project stripped...
+  pool = console
+  restat = 1
+
+build core/install/strip: phony core/CMakeFiles/install/strip.util
+
 # =============================================================================
 # Target aliases.
 
-build libnativepdf417.so: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnativepdf417.so
+build ZXing: phony core/libZXing.a
 
-build nativepdf417: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnativepdf417.so
+build libZXing.a: phony core/libZXing.a
+
+build libnative-scanner.so: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnative-scanner.so
+
+build native-scanner: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnative-scanner.so
 
 # =============================================================================
 # Folder targets.
@@ -117,7 +824,14 @@ build nativepdf417: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3
 #############################################
 # Folder: C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64
 
-build all: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnativepdf417.so
+build all: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_64/libnative-scanner.so core/all
+
+# =============================================================================
+
+#############################################
+# Folder: C:/Scanner/app/.cxx/Debug/3ja2e1p3/x86_64/core
+
+build core/all: phony core/libZXing.a
 
 # =============================================================================
 # Built-in targets
@@ -126,14 +840,14 @@ build all: phony C$:/Scanner/app/build/intermediates/cxx/Debug/3ja2e1p3/obj/x86_
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | C$:/Scanner/app/src/main/cpp/CMakeLists.txt C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCCompiler.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCCompilerABI.c C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompiler.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCompilerIdDetection.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCXXCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompileFeatures.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompilerABI.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompilerId.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineSystem.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeFindBinUtils.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeGenericSystem.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeInitializeConfigs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeLanguageInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeParseImplicitLinkInfo.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeParseLibraryArchitecture.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystem.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeTestCXXCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeTestCompilerCommon.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-FindBinUtils.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/TI-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Internal/FeatureTesting.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Determine-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Determine-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Determine.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android/Determine-Compiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Linux.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/UnixPaths.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/abis.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android-legacy.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/flags.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Determine.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Determine-Compiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/platforms.cmake CMakeCache.txt CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake
+build build.ninja: RERUN_CMAKE | C$:/Scanner/app/src/main/cpp/CMakeLists.txt C$:/Scanner/app/src/main/cpp/core/CMakeLists.txt C$:/Scanner/app/src/main/cpp/core/Version.h.in C$:/Scanner/app/src/main/cpp/core/ZXingConfig.cmake.in C$:/Scanner/app/src/main/cpp/core/zxing.pc.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/BasicConfigVersion-SameMajorVersion.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeGenericSystem.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeInitializeConfigs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeLanguageInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakePackageConfigHelpers.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckCSourceCompiles.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckCXXCompilerFlag.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckCXXSourceCompiles.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckIncludeFile.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckLibraryExists.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/FindPackageMessage.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/FindThreads.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/GNUInstallDirs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Internal/CheckCompilerFlag.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Internal/CheckSourceCompiles.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Linux.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/UnixPaths.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/WriteBasicConfigVersionFile.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/abis.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android-legacy.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/flags.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/platforms.cmake CMakeCache.txt CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/Scanner/app/src/main/cpp/CMakeLists.txt C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCCompiler.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCCompilerABI.c C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompiler.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCompilerIdDetection.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCXXCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompileFeatures.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompilerABI.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineCompilerId.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeDetermineSystem.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeFindBinUtils.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeGenericSystem.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeInitializeConfigs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeLanguageInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeParseImplicitLinkInfo.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeParseLibraryArchitecture.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystem.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeTestCXXCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeTestCompilerCommon.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-FindBinUtils.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/TI-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Internal/FeatureTesting.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Determine-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Determine-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Determine.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android/Determine-Compiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Linux.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/UnixPaths.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/abis.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android-legacy.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/flags.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Determine.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Determine-Compiler.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/platforms.cmake CMakeCache.txt CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake: phony
+build C$:/Scanner/app/src/main/cpp/CMakeLists.txt C$:/Scanner/app/src/main/cpp/core/CMakeLists.txt C$:/Scanner/app/src/main/cpp/core/Version.h.in C$:/Scanner/app/src/main/cpp/core/ZXingConfig.cmake.in C$:/Scanner/app/src/main/cpp/core/zxing.pc.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/BasicConfigVersion-SameMajorVersion.cmake.in C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCommonLanguageInclude.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeGenericSystem.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeInitializeConfigs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeLanguageInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakePackageConfigHelpers.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInformation.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CMakeSystemSpecificInitialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckCSourceCompiles.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckCXXCompilerFlag.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckCXXSourceCompiles.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckIncludeFile.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/CheckLibraryExists.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Compiler/GNU.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/FindPackageMessage.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/FindThreads.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/GNUInstallDirs.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Internal/CheckCompilerFlag.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Internal/CheckSourceCompiles.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-C.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang-CXX.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/Linux.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/Platform/UnixPaths.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/cmake/3.22.1/share/cmake-3.22/Modules/WriteBasicConfigVersionFile.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/abis.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android-legacy.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/android.toolchain.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/flags.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Clang.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android-Initialize.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/hooks/pre/Android.cmake C$:/Users/William$ Maistry/AppData/Local/Android/Sdk/ndk/29.0.13846066/build/cmake/platforms.cmake CMakeCache.txt CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake: phony
 
 
 #############################################

@@ -1,6 +1,8 @@
 {
   "buildFiles": [
-    "C:\\Scanner\\app\\src\\main\\cpp\\CMakeLists.txt"
+    "C:\\Scanner\\app\\src\\main\\cpp\\CMakeLists.txt",
+    "C:\\Scanner\\app\\src\\main\\cpp\\core\\CMakeLists.txt",
+    "C:\\Scanner\\app\\src\\main\\cpp\\core\\ZXingConfig.cmake.in"
   ],
   "cleanCommandsComponents": [
     [
@@ -17,11 +19,17 @@
     "{LIST_OF_TARGETS_TO_BUILD}"
   ],
   "libraries": {
-    "nativepdf417::@6890427a1f51a3e7e1df": {
+    "ZXing::@57760688d1f824db5d9c": {
       "toolchain": "toolchain",
       "abi": "arm64-v8a",
-      "artifactName": "nativepdf417",
-      "output": "C:\\Scanner\\app\\build\\intermediates\\cxx\\Debug\\3ja2e1p3\\obj\\arm64-v8a\\libnativepdf417.so",
+      "artifactName": "ZXing",
+      "output": "C:\\Scanner\\app\\.cxx\\Debug\\3ja2e1p3\\arm64-v8a\\core\\libZXing.a"
+    },
+    "native-scanner::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "native-scanner",
+      "output": "C:\\Scanner\\app\\build\\intermediates\\cxx\\Debug\\3ja2e1p3\\obj\\arm64-v8a\\libnative-scanner.so",
       "runtimeFiles": []
     }
   },
@@ -31,8 +39,11 @@
       "cppCompilerExecutable": "C:\\Users\\William Maistry\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13846066\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
     }
   },
-  "cFileExtensions": [],
+  "cFileExtensions": [
+    "c"
+  ],
   "cppFileExtensions": [
+    "cxx",
     "cpp"
   ]
 }
